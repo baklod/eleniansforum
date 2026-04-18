@@ -1,0 +1,12 @@
+/app/public/*
+!/app/public/.gitignore
+/framework/cache/data/*
+!/framework/cache/data/.gitignore
+/framework/sessions/*
+!/framework/sessions/.gitignore
+/framework/testing/*
+!/framework/testing/.gitignore
+/framework/views/*
+!/framework/views/.gitignore
+/logs/*
+!/logs/.gitignore
